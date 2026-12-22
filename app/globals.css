@@ -1,27 +1,81 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light dark;
+  --paper: #f3f4ef;
+  --panel: #e8ebe2;
+  --ink: #16211c;
+  --muted: #526058;
+  --line: #cfd5c9;
+  --accent: #3a3df0;
+  --on-accent: #ffffff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+[data-mode="professor"] {
+  --accent: #0b6644;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --paper: #101714;
+    --panel: #1a2420;
+    --ink: #e8eee9;
+    --muted: #9fafa6;
+    --line: #2e3b35;
+    --accent: #9aa5ff;
+    --on-accent: #101714;
+  }
+
+  [data-mode="professor"] {
+    --accent: #74d6a7;
   }
 }
 
+/* `inline` faz cada utilitário ler a variável no próprio elemento, então
+   trocar data-mode muda a cor de destaque sem nenhuma classe extra. */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-bricolage);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  padding:0;
-  margin:0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
