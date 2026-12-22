@@ -14,7 +14,7 @@ No ar em <https://marcdev.vercel.app>.
 
 ## Rodar
 
-Requer Node.js 20.9 ou mais novo.
+Requer Node.js 24, a mesma versão fixada para a Vercel em `engines`, no `package.json`.
 
 ```bash
 npm install

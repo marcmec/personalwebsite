@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 
 const variants = {
-  solid: 'rounded-full bg-accent px-5 py-2.5 font-medium text-on-accent hover:opacity-90',
+  solid: 'rounded-full border border-transparent bg-accent px-5 py-2.5 font-medium text-on-accent hover:opacity-90',
   outline: 'rounded-full border border-ink/40 px-5 py-2.5 font-medium hover:border-accent hover:text-accent',
   text: 'font-medium text-accent underline underline-offset-4 hover:decoration-2',
 } as const
