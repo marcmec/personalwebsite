@@ -59,6 +59,11 @@ npx @gltf-transform/cli optimize entrada.glb public/models/saida.glb --compress 
 
 O site é hospedado na Vercel. A branch `main` é a versão de produção.
 
+- **CI (integração contínua):** a cada push, o GitHub Actions roda lint, build, tipos e testes. A configuração está em `.github/workflows/ci.yml`.
+- **CD (entrega contínua):** a Vercel publica a `main` em produção e cria uma prévia para as outras branches.
+
+Os dois rodam em paralelo: a Vercel não espera o CI. Confira o resultado na branch antes de juntar na `main`.
+
 ## Créditos
 
 Modelos 3D sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), comprimidos a partir dos originais:

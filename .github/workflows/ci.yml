@@ -1,0 +1,37 @@
+name: CI
+
+# Roda em todo push, de qualquer branch, para o erro aparecer antes de chegar à main.
+on: push
+
+# O workflow só lê o código; o token dele não consegue alterar o repositório.
+permissions:
+  contents: read
+
+# Um push novo na mesma branch cancela a verificação anterior, que já está desatualizada.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: package.json
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      # Depois do build, porque é ele que gera os tipos das rotas.
+      - run: npm run typecheck
+      - run: npm test
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: resultados-dos-testes
+          path: test-results
+          retention-days: 7
+          if-no-files-found: ignore
