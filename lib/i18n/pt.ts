@@ -180,7 +180,7 @@ export const pt: Dictionary = {
   },
   about: {
     title: 'Fora do código',
-    text: 'Nasci em Maceió, Alagoas. Gosto de pizza, café, música, filmes, jogos, futebol, jiu-jítsu, academia e desenho.',
+    text: 'Nasci em Maceió, Alagoas. Gosto de pizza, café, música, filmes, jogos, futebol, academia e desenho. Treino jiu-jítsu desde março de 2025 e sou faixa branca com 2 graus.',
     photoAlt: 'Marcos Vinícius sorrindo com uma bebida azul iluminada',
   },
   footer: {

@@ -180,7 +180,7 @@ export const en: Dictionary = {
   },
   about: {
     title: 'Away from code',
-    text: 'I was born in Maceió, in northeastern Brazil. I enjoy pizza, coffee, music, films, games, football, jiu-jitsu, the gym and drawing.',
+    text: "I was born in Maceió, in northeastern Brazil. I enjoy pizza, coffee, music, films, games, football, the gym and drawing. I've trained jiu-jitsu since March 2025 and I'm a two-stripe white belt.",
     photoAlt: 'Marcos Vinícius smiling with a glowing blue drink',
   },
   footer: {
