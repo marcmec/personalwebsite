@@ -175,6 +175,17 @@ export const pt: Dictionary = {
       { name: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'Chakra UI', 'Ant Design', 'Three.js'] },
       { name: 'Mobile', items: ['React Native', 'Expo', 'Android nativo'] },
       { name: 'Backend e dados', items: ['Node.js', 'Hono', 'Express', 'Firebase', 'WebSockets', 'PostgreSQL', 'MySQL', 'MongoDB'] },
+      {
+        name: 'Engenharia de IA',
+        items: [
+          'Claude API',
+          'Saída estruturada com Zod',
+          'Validação das respostas por regras em código',
+          'Cache de prompts',
+          'Controle de custo',
+          'Machine learning em Python',
+        ],
+      },
       { name: 'Entrega', items: ['Git', 'CI/CD', 'Docker', 'Vercel', 'AWS Amplify', 'Scrum e XP'] },
     ],
   },
