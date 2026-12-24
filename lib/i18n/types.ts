@@ -40,8 +40,8 @@ export interface Job {
 export interface Quest {
   year: string
   text: string
-  /** Missão ainda não iniciada: aparece vazada no Quest Log. */
-  pending?: boolean
+  /** Missão em andamento: aparece vazada no Quest Log. */
+  inProgress?: boolean
 }
 
 export interface SkillGroup {
@@ -66,7 +66,7 @@ export interface Dictionary {
   }
   products: { title: string; intro: string; roleLabel: string; items: Product[]; othersTitle: string; others: SmallProject[] }
   experience: { title: string; jobs: Job[]; educationTitle: string; education: Job[] }
-  quests: { title: string; intro: string; pendingLabel: string; items: Quest[] }
+  quests: { title: string; intro: string; inProgressLabel: string; items: Quest[] }
   skills: { title: string; groups: SkillGroup[] }
   about: { title: string; text: string; photoAlt: string }
   footer: { title: string; text: string; credits: string; by: string; newTab: string }

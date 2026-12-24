@@ -27,7 +27,7 @@ export const en: Dictionary = {
       professor: {
         label: 'Professor',
         headline: 'I teach the people who will build the next software.',
-        text: "I hold a Master's in Informatics from UFAL and have taught at UNIMA/AFYA since 2024, covering software engineering, artificial intelligence and data structures.",
+        text: "I have taught at UNIMA/AFYA since 2024, covering software engineering, artificial intelligence and data structures. I'm also a PhD student in Computer Science at UFPE.",
         sceneLabel: '3D model of a classroom',
       },
     },
@@ -130,6 +130,15 @@ export const en: Dictionary = {
     educationTitle: 'Education',
     education: [
       {
+        period: '2026 to present',
+        role: 'PhD in Computer Science',
+        company: 'Informatics Center, Federal University of Pernambuco (CIn/UFPE)',
+        points: [
+          'I research the evaluation of critical systems through modeling, focusing on reliability, availability and dependability.',
+          'I am part of the MoDCS group, advised by Professor Paulo Maciel.',
+        ],
+      },
+      {
         period: '2020 to 2022',
         role: "Master's in Informatics",
         company: 'Federal University of Alagoas (UFAL)',
@@ -146,7 +155,7 @@ export const en: Dictionary = {
   quests: {
     title: 'Quest log',
     intro: 'The quests that brought me here.',
-    pendingLabel: 'not started',
+    inProgressLabel: 'in progress',
     items: [
       { year: '2013', text: 'First contact with programming, using Lego Mindstorms' },
       { year: '2017', text: 'Published my first Android app, Smzinho' },
@@ -156,7 +165,7 @@ export const en: Dictionary = {
       { year: '2024', text: 'Became a computer science professor at UNIMA' },
       { year: '2025', text: 'Published my first SaaS, Divisus, and won a local acceleration program' },
       { year: '2026', text: 'Launched Nosso Chef' },
-      { year: '????', text: 'PhD', pending: true },
+      { year: '2026', text: 'PhD in Computer Science at CIn/UFPE', inProgress: true },
     ],
   },
   skills: {
@@ -171,7 +180,7 @@ export const en: Dictionary = {
   },
   about: {
     title: 'Away from code',
-    text: 'I was born in Maceió, in northeastern Brazil. I enjoy pizza, coffee, music, films, games, football, the gym and drawing.',
+    text: 'I was born in Maceió, in northeastern Brazil. I enjoy pizza, coffee, music, films, games, football, jiu-jitsu, the gym and drawing.',
     photoAlt: 'Marcos Vinícius smiling with a glowing blue drink',
   },
   footer: {

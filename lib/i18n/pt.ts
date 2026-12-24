@@ -27,7 +27,7 @@ export const pt: Dictionary = {
       professor: {
         label: 'Professor',
         headline: 'Ensino quem vai construir o próximo software.',
-        text: 'Sou mestre em Informática pela UFAL e professor na UNIMA/AFYA desde 2024, onde dou aulas de engenharia de software, inteligência artificial e estruturas de dados.',
+        text: 'Sou professor na UNIMA/AFYA desde 2024, com aulas de engenharia de software, inteligência artificial e estruturas de dados. Faço doutorado em Ciência da Computação na UFPE.',
         sceneLabel: 'Modelo 3D de uma sala de aula',
       },
     },
@@ -130,6 +130,15 @@ export const pt: Dictionary = {
     educationTitle: 'Formação',
     education: [
       {
+        period: '2026 até hoje',
+        role: 'Doutorado em Ciência da Computação',
+        company: 'Centro de Informática da Universidade Federal de Pernambuco (CIn/UFPE)',
+        points: [
+          'Pesquiso a avaliação de sistemas críticos por meio de modelagem, com foco em confiabilidade, disponibilidade e dependabilidade.',
+          'Faço parte do grupo MoDCS, com orientação do professor Dr. Paulo Maciel.',
+        ],
+      },
+      {
         period: '2020 a 2022',
         role: 'Mestrado em Informática',
         company: 'Universidade Federal de Alagoas (UFAL)',
@@ -146,7 +155,7 @@ export const pt: Dictionary = {
   quests: {
     title: 'Quest log',
     intro: 'As missões que me trouxeram até aqui.',
-    pendingLabel: 'não iniciado',
+    inProgressLabel: 'em andamento',
     items: [
       { year: '2013', text: 'Primeiro contato com programação, usando Lego Mindstorms' },
       { year: '2017', text: 'Primeiro app Android publicado, o Smzinho' },
@@ -156,7 +165,7 @@ export const pt: Dictionary = {
       { year: '2024', text: 'Professor de computação na UNIMA' },
       { year: '2025', text: 'Primeiro SaaS publicado, o Divisus, e vitória em um programa local de aceleração' },
       { year: '2026', text: 'Nosso Chef no ar' },
-      { year: '????', text: 'Doutorado', pending: true },
+      { year: '2026', text: 'Doutorado em Ciência da Computação no CIn/UFPE', inProgress: true },
     ],
   },
   skills: {
@@ -171,7 +180,7 @@ export const pt: Dictionary = {
   },
   about: {
     title: 'Fora do código',
-    text: 'Nasci em Maceió, Alagoas. Gosto de pizza, café, música, filmes, jogos, futebol, academia e desenho.',
+    text: 'Nasci em Maceió, Alagoas. Gosto de pizza, café, música, filmes, jogos, futebol, jiu-jítsu, academia e desenho.',
     photoAlt: 'Marcos Vinícius sorrindo com uma bebida azul iluminada',
   },
   footer: {

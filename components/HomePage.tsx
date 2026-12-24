@@ -102,17 +102,17 @@ export default function HomePage({ locale }: { locale: Locale }) {
             </div>
             <ol className="ml-2 border-l-2 border-accent">
               {t.quests.items.map((quest) => (
-                <li key={quest.year} className="relative flex flex-col gap-x-6 pb-7 pl-8 last:pb-0 sm:flex-row">
+                <li key={quest.text} className="relative flex flex-col gap-x-6 pb-7 pl-8 last:pb-0 sm:flex-row">
                   <span
                     aria-hidden
                     className={`absolute top-1.5 -left-[9px] size-4 rotate-45 border-2 border-accent ${
-                      quest.pending ? 'bg-panel' : 'bg-accent'
+                      quest.inProgress ? 'bg-panel' : 'bg-accent'
                     }`}
                   />
                   <span className="w-14 shrink-0 font-mono text-lg font-medium text-accent">{quest.year}</span>
                   <span className="text-lg">
                     {quest.text}
-                    {quest.pending && <span className="text-muted"> ({t.quests.pendingLabel})</span>}
+                    {quest.inProgress && <span className="text-muted"> ({t.quests.inProgressLabel})</span>}
                   </span>
                 </li>
               ))}
